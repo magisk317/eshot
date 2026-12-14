@@ -5,5 +5,5 @@ Comment=Native KDE Wayland screenshot and offline OCR tool
 Exec=eshot
 Icon=eshot
 Terminal=false
-Categories=Graphics;Utility;
+Categories=Graphics;
 X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2
